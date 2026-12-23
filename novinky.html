@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystery Calibre – návrh webu (TEST)</title>
+<meta name="claude:search" content="Testovací ukázka návrhu nového webu chovatelské stanice německých ovčáků Mystery Calibre. Psi jsou představeni jako sběratelské karty ve vějíři, které se po kliknutí přesunou doprostřed a otočí. Novinky se listují jako tištěné noviny. Tmavý design v černé a zlaté.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Zpravodaj Mystery Calibre – novinky z chovatelské stanice německých ovčáků.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/noir.css">
+<link rel="stylesheet" href="css/noviny.css">
+<script>document.documentElement.classList.add('nv-ma-js');setTimeout(function(){if(!document.querySelector('.noviny.nv-js'))document.documentElement.classList.remove('nv-ma-js')},3000);</script>
+<script src="js/noir.js" defer></script>
+<script src="js/noviny.js" defer></script>
+<link rel="stylesheet" href="css/test-pruh.css">
+</head>
+<body class="page-novinky"><div class="test-pruh" aria-hidden="true"><span>TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST</span></div><div class="test-pruh test-pruh-dole" aria-hidden="true"><span>TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST</span></div>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<header class="site-header" data-header>
+  <a class="brand" href="index.html" aria-label="Mystery Calibre – úvod">
+    <span class="brand__mark" aria-hidden="true">MC</span>
+    <span class="brand__name">Mystery Calibre</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>
+    <span class="nav-toggle__label">Menu</span><span class="nav-toggle__icon" aria-hidden="true"></span>
+  </button>
+  <nav class="nav" id="nav" aria-label="Hlavní navigace" data-nav>
+    <ul>
+      <li><a href="index.html#psi">Psi</a></li><li><a href="novinky.html" aria-current="page">Novinky</a></li><li><a href="index.html#vycvik">Výcvik a&nbsp;stopování</a></li><li><a href="index.html#chovatelstvi">Chovatelství a&nbsp;plemeno</a></li><li><a href="index.html#o-mne">O&nbsp;mně</a></li><li><a href="index.html#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="obsah" class="desk nv-desk">
+  <!--
+    NOVINY, KTERÉ SE LISTUJÍ (css/noviny.css + js/noviny.js)
+    Skript si články sám seřadí podle data (nejnovější na titulní stranu) a sám je rozloží na strany.
+    Bez JavaScriptu se zobrazí jako obyčejný seznam.
+
+    Jak přidat novinku z administrace: do seznamu [data-noviny-clanky] vložit (kamkoli) jeden blok:
+
+    <article class="zprava" data-datum="RRRR-MM-DD">
+      <header class="zprava__head">
+        <p class="zprava__meta"><time datetime="RRRR-MM-DD">D.&nbsp;M.&nbsp;RRRR</time></p>
+        <h2 class="zprava__title">Titulek zprávy</h2>
+      </header>
+      <figure class="zprava__fig"><img src="cesta/k/fotce.jpg" width="ŠÍŘKA" height="VÝŠKA" alt="Kdo nebo co je na fotce" loading="lazy" decoding="async"><figcaption>Popisek (volitelný)</figcaption></figure>
+      <div class="zprava__body"><p>Odstavec textu.</p><p>Další odstavec.</p></div>
+    </article>
+
+    – fotka (<figure>) i text (<div class="zprava__body">) jsou volitelné; zpráva jen s titulkem se vysází jako krátká zpráva,
+    – width/height fotky = skutečné rozměry v pixelech (podle nich se počítá místo na straně),
+    – zprávy se stejným datem zůstanou v pořadí, v jakém jsou v seznamu (nebo jim dejte čas: data-datum="2018-04-19T18:00").
+  -->
+  <div class="noviny" data-noviny data-noviny-sipky="stranka">
+    <div class="paper paper--issue noviny__zdroj">
+      <header class="masthead noviny__tiraz" data-noviny-tiraz>
+        <p class="masthead__top"><span>Mystery&nbsp;Calibre</span><span>Chovatelská stanice německých ovčáků</span><span>Liberec</span></p>
+        <h1 class="masthead__title">Zpravodaj</h1>
+        <p class="masthead__bottom"><span>Novinky ze stanice</span><span data-noviny-vydani></span></p>
+      </header>
+
+      <div class="issue" data-noviny-clanky>
+        <article class="zprava" data-datum="2020-02-12">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2020-02-12">12.&nbsp;2.&nbsp;2020</time></p>
+            <h2 class="zprava__title">Čekáme štěňátka: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Allegro ze Zděného mlýna</h2>
+          </header>
+          <figure class="zprava__fig"><img src="foto/novinka-2020.jpg" width="641" height="1000" alt="Černý německý ovčák na trávě – fotka z novinky" loading="lazy" decoding="async"></figure>
+          <div class="zprava__body"><p>Narození štěňátek již netrpělivě očekáváme na začátku března. Štěňátka budou do nového domova k&nbsp;odběru v&nbsp;květnu.</p><p>Oba rodiče jsou velmi aktivní při výcviku, a&nbsp;tak miminka budou mít předpoklad pro výcvik, ale také pro rodinné fungování.</p><p>Při odběru je možné vidět nejen maminku, ale i&nbsp;babičku štěňátek, její kondici a&nbsp;vzhled v&nbsp;jejích 11,5&nbsp;letech. Toto je výhoda pro představu, jaké přednosti se snažíme předávat dále potomkům.</p><p>S&nbsp;babičkou Dignity i&nbsp;maminkou Bellou je úspěšně prováděn výcvik záchranného psa.</p></div>
+        </article>
+
+        <article class="zprava" data-datum="2018-04-19">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2018-04-19">19.&nbsp;4.&nbsp;2018</time></p>
+            <h2 class="zprava__title">Máme nakryto: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Gero z&nbsp;Berounské bašty</h2>
+          </header>
+        </article>
+
+        <article class="zprava" data-datum="2018-04-19">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2018-04-19">19.&nbsp;4.&nbsp;2018</time></p>
+            <h2 class="zprava__title">Tak jsme složili mezinárodní zkoušku GAK9 1.&nbsp;stupně</h2>
+          </header>
+          <figure class="zprava__fig"><img src="foto/dixi-kladec.jpg" width="960" height="720" alt="Dixi a nalezený kladeč po zkoušce GAK9" loading="lazy" decoding="async"><figcaption>Dixinka a&nbsp;nalezený kladeč</figcaption></figure>
+          <div class="zprava__body"><p>Dixinka (Dignity Krokodýlí farma) během semináře s&nbsp;Cony Steidinger složila mezinárodní zkoušku GAK9 1.&nbsp;stupně.</p><p>Tímto jsme mezi prvními týmy v&nbsp;ČR, které mají tuto zkoušku složenou.</p><p>Jedná se o&nbsp;stopu v&nbsp;terénu dlouhou 550&nbsp;m, hodinu starou a&nbsp;s&nbsp;kladečem na konci.</p><p>Dixinka našeho kladeče našla za 7,5&nbsp;min. I&nbsp;když to pro paničku byl poměrně náročný výkon. Stopa totiž vedla do neustálého kopce. Nu co se jiného dá tady v&nbsp;Liberci čekat. :0)</p><p>Od Dixinky to byl perfektní výkon a&nbsp;jsem moc ráda, jak se jí praktické stopy daří.</p><p>Budeme se nadále připravovat a&nbsp;brzy se pokusíme i&nbsp;o&nbsp;zkoušku 2.&nbsp;stupně. :0)</p></div>
+        </article>
+
+        <article class="zprava" data-datum="2018-04-18">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2018-04-18">18.&nbsp;4.&nbsp;2018</time></p>
+            <h2 class="zprava__title">Zúčastnili jsme se semináře s&nbsp;Cony Steidinger&nbsp;– mantrailing</h2>
+          </header>
+          <figure class="zprava__fig"><img src="foto/seminar-elva.jpg" width="1280" height="720" alt="ELVA tým a Cony Steidinger na semináři 2018" loading="lazy" decoding="async"><figcaption>ELVA tým a&nbsp;instruktorka&nbsp;– Andrejka Tvrdá, Bíba, Cony Steidinger, Romana Svobodová a&nbsp;Dignity Krokodýlí farma</figcaption></figure>
+          <div class="zprava__body"><p>Opět jsme se letos zúčastnili skvělého semináře s&nbsp;Cony Steidinger. Seminář byl zaměřený na praktické stopování&nbsp;– mantrailing.</p><p>Dixinka (Dignity Krokodýlí farma) opět předvedla, jak perfektně dokáže vypracovávat pachové stopy, a&nbsp;to nejen v&nbsp;terénu, ale i&nbsp;ve frekvenci.</p><figure class="zprava__fig"><img src="foto/dixi-stopa.jpg" width="960" height="720" alt="Dixi na stopě ve městě – mantrailing, seminář 2018" loading="lazy" decoding="async"><figcaption>Dixinka na stopě ve městě</figcaption></figure><p>Jsem na její práci a&nbsp;chuť do stopování opravdu moc pyšná.</p></div>
+        </article>
+
+        <article class="zprava" data-datum="2018-04-09">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2018-04-09">9.&nbsp;4.&nbsp;2018</time></p>
+            <h2 class="zprava__title">V&nbsp;dubnu plánujeme krytí: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Gero z&nbsp;Berounské bašty</h2>
+          </header>
+          <figure class="zprava__fig"><img src="foto/gero-adriana.jpg" width="960" height="640" alt="Gero z Berounské bašty s Adrianou Nagyovou" loading="lazy" decoding="async"><figcaption>Gero z&nbsp;Berounské bašty se svou paničkou Adrianou Nagyovou</figcaption></figure>
+          <div class="zprava__body"><p>Posíláme velkou gratulaci za jejich 1.&nbsp;místo tento víkend 6.–8.&nbsp;4.&nbsp;2018 z&nbsp;Mistrovství Slovenské republiky.</p><p>Jsou opravdu skvělý tým a&nbsp;oba moc šikovní.</p><p>Těšíme se na společné potomky Gera a&nbsp;Belly.</p></div>
+        </article>
+
+        <article class="zprava" data-datum="2018-04-07">
+          <header class="zprava__head">
+            <p class="zprava__meta"><time datetime="2018-04-07">7.&nbsp;4.&nbsp;2018</time></p>
+            <h2 class="zprava__title">Čeká nás seminář s&nbsp;Cony Steidinger&nbsp;– záchranné stopování mantrailing</h2>
+          </header>
+          <figure class="zprava__fig"><img src="foto/mt-tym.jpg" width="720" height="960" alt="Liberecký tým mantrailingu" loading="lazy" decoding="async"><figcaption>Liberecký tým mantrailingu</figcaption></figure>
+          <div class="zprava__body"><p>Už se nám zase blíží seminář s&nbsp;výbornou švýcarskou lektorkou Cony Steidinger na záchranné stopování&nbsp;– mantrailing. Tohoto semináře se opět zúčastníme s&nbsp;Dignity Krokodýlí farma stejně jako v&nbsp;minulých letech. Její seminář je pro nás vždy přínosem a&nbsp;možností vidět práci psa v&nbsp;jeho přirozené podobě. Cony nás učí spolupráci, důvěře v&nbsp;samostatnou práci psa a&nbsp;i&nbsp;to, jak psa lépe číst a&nbsp;poznávat na stopách. Dixinka je v&nbsp;pachových pracích moc šikovná a&nbsp;i&nbsp;na těchto stopách dělá velké pokroky a&nbsp;stopu od stopy má více zkušeností a&nbsp;její snaha a&nbsp;chuť najít osobu na konci stopy jsou úžasné.</p><p>Už se těšíme na nové postřehy ze semináře a&nbsp;zajímavé tipy na zlepšení naší spolupráce.</p></div>
+        </article>
+      </div>
+
+      <aside class="issue__ad noviny__zadni" data-noviny-zadni aria-label="Výcvik a poradenství">
+        <p class="issue__ad-kicker">Výcvik a&nbsp;poradenství</p>
+        <h2 class="issue__ad-title">Ráda zodpovím vaše dotazy</h2>
+        <div class="noviny__inzerat-text">
+          <p>Jestliže máte dotaz k&nbsp;výcviku svého pejska nebo chcete jen poradit, jak s&nbsp;ním správně zacházet, tak neváhejte a&nbsp;kontaktujte mě na e-mail: mystery.calibre@seznam.cz</p>
+          <p>Váš dotaz zodpovím co nejdříve nebo se v&nbsp;případě potřeby setkáme osobně a&nbsp;společně s&nbsp;pejskem si ukážeme, jak nejlépe dále postupovat.</p>
+          <p>Přeji krásný den a&nbsp;spoustu společné psí zábavy.</p>
+        </div>
+        <p class="noviny__kontakt"><a href="tel:+420732663237">+420&nbsp;732&nbsp;663&nbsp;237</a> <a href="mailto:mystery.calibre@seznam.cz">mystery.calibre@seznam.cz</a></p>
+        <p class="noviny__podpis">Romana Svobodová, Liberec</p>
+        <div class="noviny__plemeno">
+          <p class="noviny__plemeno-nadpis">Německý ovčák</p>
+          <p>Plemeno, které po mnoho let ukazuje své kvality, jako je síla, inteligence, oddanost, vlídnost, ale i&nbsp;ráznost a&nbsp;neústupnost v&nbsp;případech, kdy je to třeba.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__brand">Mystery&nbsp;Calibre</p>
+    <p>Chovatelská stanice německých ovčáků · Romana Svobodová, Liberec</p>
+    <p><a href="tel:+420732663237">+420&nbsp;732&nbsp;663&nbsp;237</a> · <a href="mailto:mystery.calibre@seznam.cz">mystery.calibre@seznam.cz</a></p>
+    <p class="site-footer__design">Návrh 02&nbsp;/&nbsp;08 · Noir a&nbsp;zlato</p>
+  </div>
+</footer>
+</body>
+</html>

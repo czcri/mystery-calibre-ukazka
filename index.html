@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystery Calibre – návrh webu (TEST)</title>
+<meta name="claude:search" content="Testovací ukázka návrhu nového webu chovatelské stanice německých ovčáků Mystery Calibre. Psi jsou představeni jako sběratelské karty ve vějíři, které se po kliknutí přesunou doprostřed a otočí. Novinky se listují jako tištěné noviny. Tmavý design v černé a zlaté.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Mystery Calibre – chovatelská stanice německých ovčáků, Liberec. Návrh 02 – Noir a zlato.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/noir.css">
+<link rel="stylesheet" href="css/karty.css">
+<link rel="stylesheet" href="css/noviny.css">
+<script>document.documentElement.classList.add('nv-ma-js');setTimeout(function(){if(!document.querySelector('.noviny.nv-js'))document.documentElement.classList.remove('nv-ma-js')},3000);</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/noir.js" defer></script>
+<script src="js/karty.js" defer></script>
+<script src="js/noviny.js" defer></script>
+<link rel="stylesheet" href="css/test-pruh.css">
+</head>
+<body class="page-index"><div class="test-pruh" aria-hidden="true"><span>TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST</span></div><div class="test-pruh test-pruh-dole" aria-hidden="true"><span>TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST&nbsp;&nbsp;&nbsp;TEST</span></div>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<header class="site-header" data-header>
+  <a class="brand" href="index.html" aria-label="Mystery Calibre – úvod">
+    <span class="brand__mark" aria-hidden="true">MC</span>
+    <span class="brand__name">Mystery Calibre</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>
+    <span class="nav-toggle__label">Menu</span><span class="nav-toggle__icon" aria-hidden="true"></span>
+  </button>
+  <nav class="nav" id="nav" aria-label="Hlavní navigace" data-nav>
+    <ul>
+      <li><a href="#psi">Psi</a></li><li><a href="novinky.html">Novinky</a></li><li><a href="#vycvik">Výcvik a&nbsp;stopování</a></li><li><a href="#chovatelstvi">Chovatelství a&nbsp;plemeno</a></li><li><a href="#o-mne">O&nbsp;mně</a></li><li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="obsah">
+  <section class="hero">
+    <div class="hero__media">
+      <img src="foto/galerie-detail.jpg" width="641" height="960" alt="Detail hlavy černého německého ovčáka" fetchpriority="high">
+    </div>
+    <div class="hero__text">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Mystery&nbsp;Calibre · Liberec</p>
+      <h1 class="hero__title">Chovatelská stanice <em>německých ovčáků</em></h1>
+      <p class="hero__lead">Plemeno, které po mnoho let ukazuje své kvality, jako je síla, inteligence, oddanost, vlídnost, ale i&nbsp;ráznost a&nbsp;neústupnost v&nbsp;případech, kdy je to třeba.</p>
+      <p class="hero__cta"><a class="btn" href="#psi">Naši psi</a><a class="link-arrow" href="#kontakt">Kontakt</a></p>
+    </div>
+  </section>
+
+  <section class="dogs" id="psi" aria-labelledby="psi-title" data-karty>
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Sběratelská edice · 7&nbsp;karet</p>
+      <h2 id="psi-title" class="section-title">Naši psi</h2>
+      <p class="section-hint"><span class="hint-desk">Najeďte na kartu a&nbsp;kliknutím ji vytáhněte z&nbsp;vějíře. Vytaženou kartu otočíte dalším kliknutím, šipkami listujete.</span><span class="hint-touch">Klepnutím kartu vytáhnete, dalším klepnutím ji otočíte, přejetím prstem listujete.</span></p>
+    </div>
+
+    <ul class="vejir" data-vejir aria-label="Vějíř karet – 7 psů"></ul>
+
+    <div class="prohlizec" data-prohlizec aria-label="Detail karty">
+      <div class="prohlizec__clona" data-clona aria-hidden="true"></div>
+      <button class="prohlizec__zavrit" type="button" data-zavrit aria-label="Zavřít detail karty"><span aria-hidden="true"></span></button>
+      <p class="visually-hidden" aria-live="polite" data-hlaseni></p>
+      <div class="prohlizec__scena" data-scena>
+
+        <!-- 01 · Dixi -->
+        <article class="karta p-krystal" id="karta-dixi" data-karta data-jmeno="Dixi" aria-labelledby="karta-dixi-jmeno karta-dixi-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto"><img src="foto/dixi-portret.jpg" width="640" height="960" alt="Dixi (Dignity Krokodýlí farma) sedí v&nbsp;trávě" loading="lazy" decoding="async" style="object-position:50% 28%"></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>01<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__odznak">Fena</p>
+              <p class="karta__bok" aria-hidden="true">Dixi</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-dixi-jmeno" data-text="Dixi">Dixi</h3>
+                <p class="karta__cele" id="karta-dixi-cele">Dignity Krokodýlí farma</p>
+                <p class="karta__role">Zakladatelka chovu</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <div class="rub__foto"><img src="foto/dixi-postoj.jpg" width="960" height="645" alt="Dixi ve výstavním postoji" loading="lazy" decoding="async" style="object-position:45% 40%"><p class="rub__cislo" aria-hidden="true">01</p></div>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Dixi</span><span class="rub__cele">Dignity Krokodýlí farma</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Dixi">
+                  <dl class="rub__bio">
+                    <div><dt>Narozena</dt><dd>12.&nbsp;9.&nbsp;2008 <mark class="flag" title="Původní web uvádí 12. 9. 2018, což nesedí (zápis …/08/…, závody od 2010) – ověřit u chovatelky">ověřit</mark></dd></div>
+                    <div><dt>Tet.&nbsp;č.</dt><dd>24648</dd></div>
+                    <div><dt>Č.&nbsp;zápisu</dt><dd>ČMKU/DS/710050/08/11</dd></div>
+                    <div><dt>Bonitace</dt><dd>4Y1/P · 2.&nbsp;třída doživotně</dd></div>
+                    <div><dt>DNA</dt><dd>CZ</dd></div>
+                    <div><dt>DKK&nbsp;/&nbsp;DLK</dt><dd>0/0 · 0/0</dd></div>
+                    <div class="rub__bio-cely"><dt>Zkoušky</dt><dd>BH, IPO1, IPO2, ZM, ZVV1, ZVV2, ZPO, ZPU1, IBHA MT&nbsp;0, IBHA MT&nbsp;1; v&nbsp;dubnu 2018 mezinárodní zkouška GAK9 1.&nbsp;stupně</dd></div>
+                  </dl>
+                  <table class="rub__tab">
+                    <caption class="visually-hidden">Výsledky Dixi ze závodů a&nbsp;výstav</caption>
+                    <thead><tr><th scope="col">Rok</th><th scope="col">Závod</th><th scope="col"><abbr title="kategorie">Kateg.</abbr></th><th scope="col"><abbr title="umístění">Umíst.</abbr></th></tr></thead>
+                    <tbody>
+                      <tr><td>2010</td><td>Klubový závod <small>věk 16&nbsp;měsíců</small></td><td>ZM</td><td>2.</td></tr>
+                      <tr><td>2010</td><td>O&nbsp;Liberecký pohár <small>věk 23&nbsp;měsíců</small></td><td>ZVV1</td><td>3.</td></tr>
+                      <tr class="je-prvni"><td>2012</td><td>Klubový závod <small>věk 4&nbsp;roky</small></td><td>ZVV2</td><td>1.</td></tr>
+                      <tr><td>2012</td><td>O&nbsp;Liberecký pohár</td><td>ZVV2</td><td>2.</td></tr>
+                      <tr><td><span title="rok neuveden">–</span></td><td>Velká cena Hrádku nad Nisou</td><td>ZVV2</td><td>3.</td></tr>
+                      <tr><td>2013</td><td>Jarní obranářský závod</td><td>ZVV2</td><td>2.</td></tr>
+                      <tr><td>2013</td><td>O&nbsp;Liberecký pohár</td><td>ZVV2</td><td>3.</td></tr>
+                      <tr class="je-prvni"><td>2013</td><td>O&nbsp;Liberecký pohár</td><td>družstva</td><td>1.</td></tr>
+                      <tr><td>2013</td><td>Velká cena Hrádku nad Nisou</td><td>ZVV2</td><td>2.</td></tr>
+                      <tr><td><span title="rok neuveden">–</span></td><td>Zimní závod Mělník-Mlazice</td><td>ZVV2</td><td>3.</td></tr>
+                      <tr><td>2014</td><td>Jenišovská dvojka</td><td>ZVV2</td><td>2.</td></tr>
+                      <tr><td>2017</td><td>O&nbsp;pohár Prachovských skal <small class="rub__zlato">+&nbsp;nejlepší obranář závodu</small></td><td>IPO3</td><td>2.</td></tr>
+                    </tbody>
+                    <tbody class="rub__tab-vystavy">
+                      <tr class="rub__tab-sekce"><th scope="colgroup" colspan="4">Výstavy</th></tr>
+                      <tr><td>2011</td><td>Krajská výstava Varnsdorf</td><td colspan="2">velmi dobrá</td></tr>
+                      <tr><td>2013</td><td>Krajská výstava Liberec</td><td colspan="2">velmi dobrá, 2.&nbsp;tř. doživotně</td></tr>
+                    </tbody>
+                  </table>
+                  <p class="rub__pozn">„–“ = rok neuveden</p>
+                  <h4 class="rub__nadpis">Povaha</h4>
+                  <p class="rub__text">Dignity (Dixi) je velmi temperamentní fena, která má neutuchající zájem o&nbsp;práci a&nbsp;ráda se učí nové cviky. Vyžaduje neustálou aktivitu. V&nbsp;obranách se vyznačuje velkým kořistnickým pudem, je výrazná aportérka a&nbsp;pachové práce odvádí přesně a&nbsp;s&nbsp;„nízkým nosem“. Při poslušnostech má veselý a&nbsp;líbivý projev, který oceňují i&nbsp;rozhodčí na zkouškách a&nbsp;závodech.</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>01&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 · Bella -->
+        <article class="karta p-duha" id="karta-bella" data-karta data-jmeno="Bella" aria-labelledby="karta-bella-jmeno karta-bella-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto"><img src="foto/bella-postoj.jpg" width="1000" height="750" alt="Bella Mystery Calibre v&nbsp;postoji na trávě, z&nbsp;profilu" loading="lazy" decoding="async" style="object-position:66% 50%"></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>02<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__odznak">Fena</p>
+              <p class="karta__bok" aria-hidden="true">Bella</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-bella-jmeno" data-text="Bella">Bella</h3>
+                <p class="karta__cele" id="karta-bella-cele">Bella Mystery Calibre</p>
+                <p class="karta__role">Vrh B · 27.&nbsp;4.&nbsp;2015</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <div class="rub__foto"><img src="foto/bella-rukav.jpg" width="1800" height="1201" alt="Bella leží s&nbsp;rukávem" loading="lazy" decoding="async" style="object-position:50% 45%"><p class="rub__cislo" aria-hidden="true">02</p></div>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Bella</span><span class="rub__cele">Bella Mystery Calibre</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Belle">
+                  <dl class="rub__bio">
+                    <div><dt>Narozena</dt><dd>27.&nbsp;4.&nbsp;2015</dd></div>
+                    <div><dt>Tet.&nbsp;č.</dt><dd>35884</dd></div>
+                    <div><dt>Č.&nbsp;zápisu</dt><dd>ČMKU/DS/99284/15/17</dd></div>
+                    <div class="rub__bio-cely"><dt>Rodiče</dt><dd>Dignity Krokodýlí farma&nbsp;<span class="x">×</span> <span class="nezlomit">Woltair Gája-Nova</span></dd></div>
+                    <div><dt>Bonitace</dt><dd>5CY1/P · 1.&nbsp;třída doživotně</dd></div>
+                    <div><dt>DNA</dt><dd>leták vrhu C: „DNA Německo“</dd></div>
+                    <div><dt>DKK&nbsp;/&nbsp;DLK</dt><dd>0/0 · 0/0</dd></div>
+                    <div><dt>Zkoušky</dt><dd>BH, ZVV1</dd></div>
+                  </dl>
+                  <table class="rub__tab">
+                    <caption class="visually-hidden">Výsledky Belly ze závodů a&nbsp;výstav</caption>
+                    <thead><tr><th scope="col">Rok</th><th scope="col">Závod</th><th scope="col"><abbr title="kategorie">Kateg.</abbr></th><th scope="col"><abbr title="umístění">Umíst.</abbr></th></tr></thead>
+                    <tbody>
+                      <tr><td>2018</td><td>BC Cup Kladno</td><td>ZVV1</td><td>2.</td></tr>
+                    </tbody>
+                    <tbody class="rub__tab-vystavy">
+                      <tr class="rub__tab-sekce"><th scope="colgroup" colspan="4">Výstavy</th></tr>
+                      <tr><td>2017</td><td>Krajská výstava Varnsdorf</td><td colspan="2">velmi dobrá, 1.&nbsp;tř. doživotně</td></tr>
+                    </tbody>
+                  </table>
+                  <h4 class="rub__nadpis">Povaha</h4>
+                  <p class="rub__text">Bella je velmi temperamentní fena s&nbsp;velkou dávkou energie. Vyznačuje se velkou chutí k&nbsp;práci a&nbsp;spoluprací s&nbsp;člověkem. Je to výrazná aportérka a&nbsp;při obranách je na ni spoleh, a&nbsp;to jak na sportovním place, tak i&nbsp;v&nbsp;praktických situacích v&nbsp;běžném životě. Je kontaktní k&nbsp;lidem, ale tvrdá v&nbsp;ohrožujících situacích či na povel.</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>02&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 · Atos -->
+        <article class="karta p-sunburst" id="karta-atos" data-karta data-jmeno="Atos" aria-labelledby="karta-atos-jmeno karta-atos-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto"><img src="foto/atos-slama.jpg" width="900" height="600" alt="Atos Mystery Calibre leží na balíku slámy" loading="lazy" decoding="async" style="object-position:52% 40%"></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>03<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__bok" aria-hidden="true">Atos</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-atos-jmeno" data-text="Atos">Atos</h3>
+                <p class="karta__cele" id="karta-atos-cele">Atos Mystery Calibre</p>
+                <p class="karta__role">Vrh A</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <div class="rub__foto"><img src="foto/atos-lukas.jpg" width="960" height="640" alt="Atos s&nbsp;Lukášem na sněhu" loading="lazy" decoding="async" style="object-position:50% 40%"><p class="rub__cislo" aria-hidden="true">03</p></div>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Atos</span><span class="rub__cele">Atos Mystery Calibre</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Atosovi">
+                  <dl class="rub__bio">
+                    <div><dt>Narození</dt><dd><mark class="todo-tag">doplnit</mark></dd></div>
+                    <div><dt>Vrh</dt><dd>A</dd></div>
+                    <div class="rub__bio-cely"><dt>Rodiče</dt><dd>Dignity Krokodýlí farma&nbsp;<span class="x">×</span> Kery Kamos Durabo</dd></div>
+                  </dl>
+                  <h4 class="rub__nadpis">O&nbsp;Atosovi</h4>
+                  <blockquote class="rub__citat"><p>„Atosek 2&nbsp;měsíce a&nbsp;už se těší na nového páníčka, kterého dobře zná.“</p><footer>z&nbsp;původního webu</footer></blockquote>
+                  <p class="todo-box"><span class="todo-tag">Doplnit</span> krátké pojednání o&nbsp;Atosovi&nbsp;– podklad od chovatelky</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>03&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 · Bastet -->
+        <article class="karta p-duha" id="karta-bastet" data-karta data-jmeno="Bastet" aria-labelledby="karta-bastet-jmeno karta-bastet-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto"><img src="foto/bastet.jpg" width="1800" height="1013" alt="Bastet Mystery Calibre sedí v&nbsp;trávě" loading="lazy" decoding="async" style="object-position:48% 40%"></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>04<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__bok" aria-hidden="true">Bastet</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-bastet-jmeno" data-text="Bastet">Bastet</h3>
+                <p class="karta__cele" id="karta-bastet-cele">Bastet Mystery Calibre</p>
+                <p class="karta__role">Vrh B · 27.&nbsp;4.&nbsp;2015</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <div class="rub__foto"><img src="foto/bastet.jpg" width="1800" height="1013" alt="Bastet Mystery Calibre sedí v&nbsp;trávě" loading="lazy" decoding="async" style="object-position:50% 25%"><p class="rub__cislo" aria-hidden="true">04</p></div>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Bastet</span><span class="rub__cele">Bastet Mystery Calibre</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Bastet">
+                  <dl class="rub__bio">
+                    <div><dt>Narození</dt><dd>27.&nbsp;4.&nbsp;2015</dd></div>
+                    <div class="rub__bio-cely"><dt>Rodiče</dt><dd>Dignity Krokodýlí farma&nbsp;<span class="x">×</span> <span class="nezlomit">Woltair Gája-Nova</span></dd></div>
+                    <div class="rub__bio-cely"><dt>Vrh B</dt><dd>Bella, Bafalo Bill, Brina, Bastet&nbsp;– Mystery Calibre</dd></div>
+                  </dl>
+                  <h4 class="rub__nadpis">O&nbsp;Bastet</h4>
+                  <p class="todo-box"><span class="todo-tag">Doplnit</span> krátké pojednání o&nbsp;Bastet</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>04&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05 · Bafalo Bill -->
+        <article class="karta p-sunburst karta--bezfoto karta--dlouhe" id="karta-bafalo-bill" data-karta data-jmeno="Bafalo Bill" aria-labelledby="karta-bafalo-bill-jmeno karta-bafalo-bill-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto karta__foto--prazdne"><span class="karta__prazdne"><span class="karta__prazdne-ram" aria-hidden="true"></span>Foto doplníme</span></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>05<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__bok" aria-hidden="true">Bafalo Bill</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-bafalo-bill-jmeno" data-text="Bafalo Bill">Bafalo Bill</h3>
+                <p class="karta__cele" id="karta-bafalo-bill-cele">Bafalo Bill Mystery Calibre</p>
+                <p class="karta__role">Vrh B · 27.&nbsp;4.&nbsp;2015</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <figure class="rub__foto"><img src="foto/stenata-vrh-b.jpg" width="1280" height="720" alt="Štěňata vrhu B s&nbsp;matkou v&nbsp;porodní bedně" loading="lazy" decoding="async" style="object-position:50% 50%"><figcaption>Vrh B, snímek z&nbsp;11.&nbsp;5.&nbsp;2015</figcaption><p class="rub__cislo" aria-hidden="true">05</p></figure>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Bafalo Bill</span><span class="rub__cele">Mystery Calibre</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Bafalo Billovi">
+                  <dl class="rub__bio">
+                    <div><dt>Narození</dt><dd>27.&nbsp;4.&nbsp;2015</dd></div>
+                    <div class="rub__bio-cely"><dt>Rodiče</dt><dd>Dignity Krokodýlí farma&nbsp;<span class="x">×</span> <span class="nezlomit">Woltair Gája-Nova</span></dd></div>
+                    <div class="rub__bio-cely"><dt>Vrh B</dt><dd>Bella, Bafalo Bill, Brina, Bastet&nbsp;– Mystery Calibre</dd></div>
+                  </dl>
+                  <h4 class="rub__nadpis">O&nbsp;Bafalo Billovi</h4>
+                  <p class="todo-box"><span class="todo-tag">Doplnit</span> krátké pojednání o&nbsp;Bafalo Billovi a&nbsp;samostatnou fotku</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>05&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06 · Brina -->
+        <article class="karta p-duha karta--bezfoto" id="karta-brina" data-karta data-jmeno="Brina" aria-labelledby="karta-brina-jmeno karta-brina-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto karta__foto--prazdne"><span class="karta__prazdne"><span class="karta__prazdne-ram" aria-hidden="true"></span>Foto doplníme</span></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>06<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__bok" aria-hidden="true">Brina</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-brina-jmeno" data-text="Brina">Brina</h3>
+                <p class="karta__cele" id="karta-brina-cele">Brina Mystery Calibre</p>
+                <p class="karta__role">Vrh B · 27.&nbsp;4.&nbsp;2015</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <figure class="rub__foto"><img src="foto/stenata-vrh-b.jpg" width="1280" height="720" alt="Štěňata vrhu B s&nbsp;matkou v&nbsp;porodní bedně" loading="lazy" decoding="async" style="object-position:50% 50%"><figcaption>Vrh B, snímek z&nbsp;11.&nbsp;5.&nbsp;2015</figcaption><p class="rub__cislo" aria-hidden="true">06</p></figure>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Brina</span><span class="rub__cele">Brina Mystery Calibre</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Brině">
+                  <dl class="rub__bio">
+                    <div><dt>Narození</dt><dd>27.&nbsp;4.&nbsp;2015</dd></div>
+                    <div class="rub__bio-cely"><dt>Rodiče</dt><dd>Dignity Krokodýlí farma&nbsp;<span class="x">×</span> <span class="nezlomit">Woltair Gája-Nova</span></dd></div>
+                    <div class="rub__bio-cely"><dt>Vrh B</dt><dd>Bella, Bafalo Bill, Brina, Bastet&nbsp;– Mystery Calibre</dd></div>
+                  </dl>
+                  <h4 class="rub__nadpis">O&nbsp;Brině</h4>
+                  <p class="todo-box"><span class="todo-tag">Doplnit</span> krátké pojednání o&nbsp;Brině a&nbsp;samostatnou fotku</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>06&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07 · Gero (host) -->
+        <article class="karta p-zlaty" id="karta-gero" data-karta data-jmeno="Gero" aria-labelledby="karta-gero-jmeno karta-gero-cele">
+          <div class="karta__3d">
+            <div class="karta__lic">
+              <div class="karta__foto"><img src="foto/gero-pohary.jpg" width="960" height="640" alt="Gero z&nbsp;Berounské bašty mezi poháry" loading="lazy" decoding="async" style="object-position:58% 45%"></div>
+              <span class="karta__vzor" aria-hidden="true"></span>
+              <span class="karta__ram" aria-hidden="true"></span>
+              <span class="karta__holo" aria-hidden="true"></span>
+              <p class="karta__cislo"><span class="visually-hidden">Karta </span>07<span class="karta__z"><span class="visually-hidden"> ze</span><span aria-hidden="true">&#8202;/&#8202;</span>07</span></p>
+              <p class="karta__sada" aria-hidden="true"><span>Mystery Calibre</span><span class="karta__znak">MC</span></p>
+              <p class="karta__odznak">Host</p>
+              <p class="karta__bok" aria-hidden="true">Gero</p>
+              <div class="karta__stitek">
+                <h3 class="karta__jmeno" id="karta-gero-jmeno" data-text="Gero">Gero</h3>
+                <p class="karta__cele" id="karta-gero-cele">Gero z&nbsp;Berounské bašty</p>
+                <p class="karta__role">Krycí pes · otec vrhu C</p>
+              </div>
+              <span class="karta__lesk" aria-hidden="true"></span>
+            </div>
+            <div class="karta__rub">
+              <div class="rub__papir">
+                <div class="rub__foto"><img src="foto/gero-adriana.jpg" width="960" height="640" alt="Gero z&nbsp;Berounské bašty se svou paničkou Adrianou Nagyovou" loading="lazy" decoding="async" style="object-position:50% 35%"><p class="rub__cislo" aria-hidden="true">07</p></div>
+                <p class="rub__pruh" aria-hidden="true"><span class="rub__jmeno">Gero</span><span class="rub__cele">Gero z&nbsp;Berounské bašty</span></p>
+                <div class="rub__telo" data-rub role="region" aria-label="Rub karty – údaje o&nbsp;Gerovi">
+                  <dl class="rub__bio">
+                    <div class="rub__bio-cely"><dt>Psovodka</dt><dd>Adriana Nagyová</dd></div>
+                    <div><dt>DKK&nbsp;/&nbsp;DLK</dt><dd>0/0 · 0/0</dd></div>
+                    <div><dt>Zkoušky</dt><dd>BH, IPO1, IPO2, IPO3</dd></div>
+                    <div class="rub__bio-cely"><dt>Vrh C</dt><dd>2018, s&nbsp;Bellou Mystery Calibre</dd></div>
+                  </dl>
+                  <table class="rub__tab rub__tab--3">
+                    <caption class="visually-hidden">Úspěchy Gera</caption>
+                    <thead><tr><th scope="col">Rok</th><th scope="col">Závod</th><th scope="col"><abbr title="umístění">Umíst.</abbr></th></tr></thead>
+                    <tbody>
+                      <tr><td>2017</td><td>FCI WM</td><td>nejlepší obrany</td></tr>
+                      <tr class="je-prvni"><td>2018</td><td>Mistrovství Slovenské republiky <small>6.–8.&nbsp;4.&nbsp;2018</small></td><td>1.&nbsp;místo, mistr SR</td></tr>
+                    </tbody>
+                  </table>
+                  <h4 class="rub__nadpis">O&nbsp;Gerovi</h4>
+                  <blockquote class="rub__citat"><p>„Jsou opravdu skvělý tým a&nbsp;oba moc šikovní.“</p><footer>o&nbsp;Gerovi a&nbsp;Adrianě, novinka z&nbsp;9.&nbsp;4.&nbsp;2018</footer></blockquote>
+                  <p class="todo-box"><span class="todo-tag">Doplnit</span> krátké pojednání o&nbsp;Gerovi</p>
+                </div>
+                <p class="rub__pata" aria-hidden="true"><span>Mystery Calibre<span class="rub__pata-x"> · sběratelské karty</span></span><span>07&#8202;/&#8202;07</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="prohlizec__ovladani">
+        <button class="pr-btn pr-btn--sipka" type="button" data-predchozi aria-label="Předchozí karta"><span aria-hidden="true">←</span></button>
+        <button class="pr-btn pr-btn--otocit" type="button" data-otocit aria-pressed="false"><span class="pr-btn__ikona" aria-hidden="true"></span>Otočit kartu</button>
+        <button class="pr-btn pr-btn--sipka" type="button" data-dalsi aria-label="Další karta"><span aria-hidden="true">→</span></button>
+      </div>
+      <p class="prohlizec__napoveda" aria-hidden="true"><kbd>←</kbd> <kbd>→</kbd> listovat · <kbd>Enter</kbd> otočit · <kbd>Esc</kbd> zavřít</p>
+    </div>
+
+    <details class="legend">
+      <summary>Vysvětlivky zkratek</summary>
+      <dl><div><dt>DKK</dt><dd>dysplazie kyčelního kloubu</dd></div><div><dt>DLK</dt><dd>dysplazie loketního kloubu (0/0 = bez nálezu)</dd></div><div><dt>BH</dt><dd>zkouška doprovodného psa</dd></div><div><dt>ZVV</dt><dd>zkouška všestranného výcviku</dd></div><div><dt>IPO</dt><dd>zkouška podle mezinárodního zkušebního řádu (IPO1–3 jsou stupně)</dd></div><div><dt>MT</dt><dd>mantrailing</dd></div></dl>
+    </details>
+  </section>
+
+  <section class="news-teaser nv-teaser" id="novinky" aria-labelledby="novinky-title">
+  <div class="noviny" data-noviny data-noviny-limit="3" data-noviny-max-vyska="640" data-noviny-rezerva="150" data-noviny-nadpisy="3" data-noviny-obsah="ne" data-noviny-seznam="ne">
+    <div class="paper noviny__zdroj">
+      <header class="masthead masthead--small noviny__tiraz" data-noviny-tiraz>
+        <p class="masthead__top"><span>Mystery&nbsp;Calibre</span><span>Chovatelská stanice německých ovčáků</span><span>Liberec</span></p>
+        <h2 class="masthead__title" id="novinky-title">Zpravodaj</h2>
+        <p class="masthead__bottom"><span>Novinky ze stanice</span><span data-noviny-vydani></span></p>
+      </header>
+
+  <div class="issue" data-noviny-clanky>
+          <article class="zprava" data-datum="2020-02-12">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2020-02-12">12.&nbsp;2.&nbsp;2020</time></p>
+              <h3 class="zprava__title">Čekáme štěňátka: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Allegro ze Zděného mlýna</h3>
+            </header>
+            <figure class="zprava__fig"><img src="foto/novinka-2020.jpg" width="641" height="1000" alt="Černý německý ovčák na trávě – fotka z novinky" loading="lazy" decoding="async"></figure>
+            <div class="zprava__body"><p>Narození štěňátek již netrpělivě očekáváme na začátku března. Štěňátka budou do nového domova k&nbsp;odběru v&nbsp;květnu.</p><p>Oba rodiče jsou velmi aktivní při výcviku, a&nbsp;tak miminka budou mít předpoklad pro výcvik, ale také pro rodinné fungování.</p><p>Při odběru je možné vidět nejen maminku, ale i&nbsp;babičku štěňátek, její kondici a&nbsp;vzhled v&nbsp;jejích 11,5&nbsp;letech. Toto je výhoda pro představu, jaké přednosti se snažíme předávat dále potomkům.</p><p>S&nbsp;babičkou Dignity i&nbsp;maminkou Bellou je úspěšně prováděn výcvik záchranného psa.</p></div>
+          </article>
+
+          <article class="zprava" data-datum="2018-04-19">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2018-04-19">19.&nbsp;4.&nbsp;2018</time></p>
+              <h3 class="zprava__title">Máme nakryto: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Gero z&nbsp;Berounské bašty</h3>
+            </header>
+          </article>
+
+          <article class="zprava" data-datum="2018-04-19">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2018-04-19">19.&nbsp;4.&nbsp;2018</time></p>
+              <h3 class="zprava__title">Tak jsme složili mezinárodní zkoušku GAK9 1.&nbsp;stupně</h3>
+            </header>
+            <figure class="zprava__fig"><img src="foto/dixi-kladec.jpg" width="960" height="720" alt="Dixi a nalezený kladeč po zkoušce GAK9" loading="lazy" decoding="async"><figcaption>Dixinka a&nbsp;nalezený kladeč</figcaption></figure>
+            <div class="zprava__body"><p>Dixinka (Dignity Krokodýlí farma) během semináře s&nbsp;Cony Steidinger složila mezinárodní zkoušku GAK9 1.&nbsp;stupně.</p><p>Tímto jsme mezi prvními týmy v&nbsp;ČR, které mají tuto zkoušku složenou.</p><p>Jedná se o&nbsp;stopu v&nbsp;terénu dlouhou 550&nbsp;m, hodinu starou a&nbsp;s&nbsp;kladečem na konci.</p><p>Dixinka našeho kladeče našla za 7,5&nbsp;min. I&nbsp;když to pro paničku byl poměrně náročný výkon. Stopa totiž vedla do neustálého kopce. Nu co se jiného dá tady v&nbsp;Liberci čekat. :0)</p><p>Od Dixinky to byl perfektní výkon a&nbsp;jsem moc ráda, jak se jí praktické stopy daří.</p><p>Budeme se nadále připravovat a&nbsp;brzy se pokusíme i&nbsp;o&nbsp;zkoušku 2.&nbsp;stupně. :0)</p></div>
+          </article>
+
+          <article class="zprava" data-datum="2018-04-18">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2018-04-18">18.&nbsp;4.&nbsp;2018</time></p>
+              <h3 class="zprava__title">Zúčastnili jsme se semináře s&nbsp;Cony Steidinger&nbsp;– mantrailing</h3>
+            </header>
+            <figure class="zprava__fig"><img src="foto/seminar-elva.jpg" width="1280" height="720" alt="ELVA tým a Cony Steidinger na semináři 2018" loading="lazy" decoding="async"><figcaption>ELVA tým a&nbsp;instruktorka&nbsp;– Andrejka Tvrdá, Bíba, Cony Steidinger, Romana Svobodová a&nbsp;Dignity Krokodýlí farma</figcaption></figure>
+            <div class="zprava__body"><p>Opět jsme se letos zúčastnili skvělého semináře s&nbsp;Cony Steidinger. Seminář byl zaměřený na praktické stopování&nbsp;– mantrailing.</p><p>Dixinka (Dignity Krokodýlí farma) opět předvedla, jak perfektně dokáže vypracovávat pachové stopy, a&nbsp;to nejen v&nbsp;terénu, ale i&nbsp;ve frekvenci.</p><figure class="zprava__fig"><img src="foto/dixi-stopa.jpg" width="960" height="720" alt="Dixi na stopě ve městě – mantrailing, seminář 2018" loading="lazy" decoding="async"><figcaption>Dixinka na stopě ve městě</figcaption></figure><p>Jsem na její práci a&nbsp;chuť do stopování opravdu moc pyšná.</p></div>
+          </article>
+
+          <article class="zprava" data-datum="2018-04-09">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2018-04-09">9.&nbsp;4.&nbsp;2018</time></p>
+              <h3 class="zprava__title">V&nbsp;dubnu plánujeme krytí: Bella Mystery&nbsp;Calibre&nbsp;<span class="x">×</span> Gero z&nbsp;Berounské bašty</h3>
+            </header>
+            <figure class="zprava__fig"><img src="foto/gero-adriana.jpg" width="960" height="640" alt="Gero z Berounské bašty s Adrianou Nagyovou" loading="lazy" decoding="async"><figcaption>Gero z&nbsp;Berounské bašty se svou paničkou Adrianou Nagyovou</figcaption></figure>
+            <div class="zprava__body"><p>Posíláme velkou gratulaci za jejich 1.&nbsp;místo tento víkend 6.–8.&nbsp;4.&nbsp;2018 z&nbsp;Mistrovství Slovenské republiky.</p><p>Jsou opravdu skvělý tým a&nbsp;oba moc šikovní.</p><p>Těšíme se na společné potomky Gera a&nbsp;Belly.</p></div>
+          </article>
+
+          <article class="zprava" data-datum="2018-04-07">
+            <header class="zprava__head">
+              <p class="zprava__meta"><time datetime="2018-04-07">7.&nbsp;4.&nbsp;2018</time></p>
+              <h3 class="zprava__title">Čeká nás seminář s&nbsp;Cony Steidinger&nbsp;– záchranné stopování mantrailing</h3>
+            </header>
+            <figure class="zprava__fig"><img src="foto/mt-tym.jpg" width="720" height="960" alt="Liberecký tým mantrailingu" loading="lazy" decoding="async"><figcaption>Liberecký tým mantrailingu</figcaption></figure>
+            <div class="zprava__body"><p>Už se nám zase blíží seminář s&nbsp;výbornou švýcarskou lektorkou Cony Steidinger na záchranné stopování&nbsp;– mantrailing. Tohoto semináře se opět zúčastníme s&nbsp;Dignity Krokodýlí farma stejně jako v&nbsp;minulých letech. Její seminář je pro nás vždy přínosem a&nbsp;možností vidět práci psa v&nbsp;jeho přirozené podobě. Cony nás učí spolupráci, důvěře v&nbsp;samostatnou práci psa a&nbsp;i&nbsp;to, jak psa lépe číst a&nbsp;poznávat na stopách. Dixinka je v&nbsp;pachových pracích moc šikovná a&nbsp;i&nbsp;na těchto stopách dělá velké pokroky a&nbsp;stopu od stopy má více zkušeností a&nbsp;její snaha a&nbsp;chuť najít osobu na konci stopy jsou úžasné.</p><p>Už se těšíme na nové postřehy ze semináře a&nbsp;zajímavé tipy na zlepšení naší spolupráce.</p></div>
+          </article>
+        </div>
+
+      <aside class="issue__ad noviny__zadni" data-noviny-zadni aria-label="Všechny zprávy a kontakt">
+        <p class="issue__ad-kicker">Zpravodaj Mystery&nbsp;Calibre</p>
+        <h3 class="issue__ad-title">Všechny zprávy najdete v&nbsp;celém vydání</h3>
+        <p class="noviny__odkaz"><a href="novinky.html">Otevřít celé vydání&nbsp;→</a></p>
+        <div class="noviny__plemeno">
+          <p class="noviny__plemeno-nadpis">Výcvik a&nbsp;poradenství</p>
+          <p>Ráda zodpovím vaše dotazy.</p>
+        </div>
+        <p class="noviny__kontakt"><a href="tel:+420732663237">+420&nbsp;732&nbsp;663&nbsp;237</a> <a href="mailto:mystery.calibre@seznam.cz">mystery.calibre@seznam.cz</a></p>
+        <p class="noviny__podpis">Romana Svobodová, Liberec</p>
+      </aside>
+    </div>
+  </div>
+  <p class="nv-teaser__vice"><a class="link-arrow" href="novinky.html">Všechny novinky ve Zpravodaji</a></p>
+</section>
+
+  <section class="romana" id="o-mne" aria-labelledby="romana-title">
+    <figure class="romana__media">
+      <img src="foto/romana-a-psi.jpg" width="480" height="280" alt="Romana Svobodová se třemi psy v poli" loading="lazy" decoding="async">
+      <figcaption>Romana Svobodová</figcaption>
+    </figure>
+    <div class="romana__text">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>O&nbsp;mně</p>
+      <h2 class="section-title" id="romana-title">Dětské přání</h2>
+      <p>Již od dětství jsem si přála mít německého ovčáka a&nbsp;od chvíle, kdy německé ovčáky mám, jsem s&nbsp;nimi zažila spoustu krásných chvil jak doma, tak při výcviku.</p><p>Výcviku psů se věnuji již 18&nbsp;let. Začala jsem s&nbsp;výcvikem pro rodinu (pro domácí potřebu), následně jsem se věnovala sportovní kynologii a&nbsp;nyní se již 7&nbsp;let věnuji i&nbsp;výcviku služebních psů.</p><p>Díky mým zkušenostem s&nbsp;výcvikem psů v&nbsp;různých oblastech i&nbsp;odlišných plemen mohu v&nbsp;případě dotazu pomoci s&nbsp;výcvikem vašeho pejska, aby váš společný život byl šťastný a&nbsp;pohodový.</p>
+      <p><mark class="flag flag--block">ověřit: „18 let“ a&nbsp;„7 let“ platilo v&nbsp;roce 2018</mark></p>
+    </div>
+    <div class="romana__more">
+      <blockquote class="romana__quote">
+        <p>„S&nbsp;takovým potenciálem mi bylo líto neposlat tyto vlastnosti dalším jedincům, a&nbsp;tak jsem si založila chovnou stanici německých ovčáků&nbsp;– MYSTERY CALIBRE.“</p>
+      </blockquote>
+      <div class="romana__omne">
+        <h3 class="romana__omne-title">O&nbsp;mně</h3>
+        <p>Až kam mi paměť sahá, tak jsem si vždy přála cvičit psy. Už jako malé dítě jsem mluvila o&nbsp;psech a&nbsp;o&nbsp;tom, že je chci a&nbsp;jednou je budu cvičit. Mým favoritem byl od počátku německý ovčák.</p>
+        <a class="link-arrow" href="#">Celý příběh</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tiles" aria-labelledby="tiles-title">
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Výcvik, stopování a&nbsp;chov</p>
+      <h2 class="section-title" id="tiles-title">Co děláme</h2>
+    </div>
+    <div class="tiles__grid">
+        <article class="tile" id="vycvik">
+          <div class="tile__media"><img src="foto/vycvik-obrana.jpg" width="960" height="720" alt="Výcvik obrany – pes zakousnutý do rukávu" loading="lazy" decoding="async"></div>
+          <div class="tile__body">
+            <p class="tile__no">01</p>
+            <h3 class="tile__title">Výcvik</h3>
+            <p>Základní pravidlo výcviku je&nbsp;– výcvik je zábava. Výcvik je třeba dělat tak, aby bavil nejen psa, ale také psovoda.</p>
+            <ul class="tile__rules"><li>výcvik je zábava</li><li>důslednost</li><li>postupujte od jednoduchého ke složitému</li><li>při výcviku se klidně vraťte zpět</li><li>vysoká motivace</li><li>postupujte krok za krokem</li><li>buďte při výcviku tady a&nbsp;teď</li></ul>
+            <a class="link-arrow" href="#">Celá stránka<span class="visually-hidden">: Výcvik</span></a>
+          </div>
+        </article>
+        <article class="tile" id="stopovani">
+          <div class="tile__media"><img src="foto/dixi-stopa.jpg" width="960" height="720" alt="Dixi na stopě ve městě – mantrailing, seminář 2018" loading="lazy" decoding="async"></div>
+          <div class="tile__body">
+            <p class="tile__no">02</p>
+            <h3 class="tile__title">Praktické stopování</h3>
+            <p>Když hovoříme o&nbsp;MT, jedná se vlastně o&nbsp;záchranné stopování. Vypracování praktické stopy s&nbsp;cílem nalézt ztracenou, pohřešovanou osobu na základě jejího individuálního pachu.</p>
+            <blockquote class="tile__quote"><p>„MT je snaha využít nadprůměrných schopností psa k&nbsp;vypracování pachových stop, abychom mohli zachránit lidské životy jejich včasným nalezením.“</p></blockquote>
+            <a class="link-arrow" href="#">Celá stránka<span class="visually-hidden">: Praktické stopování</span></a>
+          </div>
+        </article>
+        <article class="tile" id="chovatelstvi">
+          <div class="tile__media"><img src="foto/stenata-vrh-b.jpg" width="1280" height="720" alt="Štěňata vrhu B s matkou v porodní bedně, 11. 5. 2015" loading="lazy" decoding="async"></div>
+          <div class="tile__body">
+            <p class="tile__no">03</p>
+            <h3 class="tile__title">Chovatelství</h3>
+            <p>Zde je třeba v&nbsp;první řadě uvést, že není vhodné mít štěňata za každou cenu. Vždy je třeba si promyslet, co vlastně těm štěňatům chci dát do vínku od jejich rodičů.</p>
+            <blockquote class="tile__quote"><p>„Zdraví je z&nbsp;mého pohledu věc číslo jedna a&nbsp;až potom můžeme říkat, že chceme štěně takové či onaké.“</p></blockquote>
+            <a class="link-arrow" href="#">Celá stránka<span class="visually-hidden">: Chovatelství</span></a>
+          </div>
+        </article>
+        <article class="tile" id="plemeno">
+          <div class="tile__media"><img src="foto/galerie-profil.jpg" width="640" height="960" alt="Černý německý ovčák z profilu zblízka" loading="lazy" decoding="async"></div>
+          <div class="tile__body">
+            <p class="tile__no">04</p>
+            <h3 class="tile__title">Více o&nbsp;plemeni</h3>
+            <p>Oficiálně uznané plemeno existuje od roku 1899, kdy byl uznán jeho standard jako samostatného plemene. Jako první byl do plemenné knihy zapsán Horand von Grafrath (číslo SZ-1).</p>
+            <dl class="tile__facts"><div><dt>Psi</dt><dd>60–65&nbsp;cm · 30–40&nbsp;kg</dd></div><div><dt>Feny</dt><dd>55–60&nbsp;cm · 22–32&nbsp;kg</dd></div></dl><p class="tile__note">Délka trupu přesahuje kohoutkovou výšku zhruba o&nbsp;10–17&nbsp;%.</p>
+            <a class="link-arrow" href="#">Celá stránka<span class="visually-hidden">: Více o&nbsp;plemeni</span></a>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Galerie">
+    <ul class="gallery__strip"><li><img src="foto/galerie-skok.jpg" width="500" height="750" alt="Černý německý ovčák ve skoku v poli" loading="lazy" decoding="async"></li><li><img src="foto/galerie-dva.jpg" width="960" height="640" alt="Dva černí němečtí ovčáci v trávě" loading="lazy" decoding="async"></li><li><img src="foto/galerie-detail.jpg" width="641" height="960" alt="Detail hlavy černého německého ovčáka" loading="lazy" decoding="async"></li><li><img src="foto/galerie-snih.jpg" width="1280" height="853" alt="Dva ovčáci si hrají ve sněhu" loading="lazy" decoding="async"></li><li><img src="foto/galerie-pole.jpg" width="600" height="900" alt="Černý německý ovčák ve zlatém poli" loading="lazy" decoding="async"></li></ul>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="kontakt-title">
+    <p class="eyebrow eyebrow--center">Kontakt</p>
+    <h2 class="contact__title" id="kontakt-title">Ráda zodpovím vaše dotazy</h2>
+    <p class="contact__lead">Jestliže máte dotaz k&nbsp;výcviku svého pejska nebo chcete jen poradit, jak s&nbsp;ním správně zacházet, tak neváhejte a&nbsp;kontaktujte mě na e-mail:</p>
+    <p class="contact__links">
+      <a class="contact__mail" href="mailto:mystery.calibre@seznam.cz">mystery.calibre@seznam.cz</a>
+      <a class="contact__phone" href="tel:+420732663237">+420&nbsp;732&nbsp;663&nbsp;237</a>
+    </p>
+    <div class="contact__text"><p>Váš dotaz zodpovím co nejdříve nebo se v&nbsp;případě potřeby setkáme osobně a&nbsp;společně s&nbsp;pejskem si ukážeme, jak nejlépe dále postupovat.</p><p>Přeji krásný den a&nbsp;spoustu společné psí zábavy.</p></div>
+    <p class="contact__sign">Romana Svobodová · Liberec</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__brand">Mystery&nbsp;Calibre</p>
+    <p>Chovatelská stanice německých ovčáků · Romana Svobodová, Liberec</p>
+    <p><a href="tel:+420732663237">+420&nbsp;732&nbsp;663&nbsp;237</a> · <a href="mailto:mystery.calibre@seznam.cz">mystery.calibre@seznam.cz</a></p>
+    <p class="site-footer__design">Návrh 02&nbsp;/&nbsp;08 · Noir a&nbsp;zlato</p>
+  </div>
+</footer>
+</body>
+</html>
